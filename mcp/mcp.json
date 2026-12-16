@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quaydata": {
+      "url": "https://www.quaydata.io/api/mcp",
+      "headers": { "x-api-key": "qd_your_key" }
+    }
+  }
+}
